@@ -1,0 +1,4 @@
+body{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;max-width:44rem;margin:3rem auto;padding:0 1.25rem;line-height:1.7;color:#1f2328;background:#fff}
+h1{font-size:1.6rem;margin-bottom:.25rem}h2{font-size:1.1rem;margin-top:2rem}
+.muted{color:#656d76;font-size:.9rem}a{color:#0969da}
+@media (prefers-color-scheme:dark){body{color:#e6edf3;background:#0d1117}.muted{color:#8d96a0}a{color:#4493f8}}
